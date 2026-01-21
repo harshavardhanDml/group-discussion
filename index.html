@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>College Discussion & Photos</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- LOGIN -->
+  <div id="loginBox">
+    <h2>Enter Your Name</h2>
+    <input type="text" id="usernameInput" placeholder="Your name">
+    <button onclick="login()">Enter</button>
+  </div>
+
+  <!-- DISCUSSION + PHOTOS -->
+  <div id="discussionBox" class="hidden">
+
+    <!-- Messages -->
+    <h1>College Friends Discussion</h1>
+    <textarea id="messageInput" placeholder="Write something important..."></textarea>
+    <button onclick="postMessage()">Post</button>
+    <div id="messages"></div>
+
+    <!-- Photos -->
+    <h2>Group Photos</h2>
+    <input type="text" id="photoInput" placeholder="Paste image URL here">
+    <button onclick="postPhoto()">Add Photo</button>
+    <div id="photos"></div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
